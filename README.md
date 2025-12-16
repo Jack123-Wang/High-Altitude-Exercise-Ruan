@@ -4,7 +4,7 @@ Scripts used for data analysis in **Single-Cell Transcriptomics and Proteomics R
 
 Most scripts rely on the use of R software：
 
-1.QC Clustering MapQuery.R
+1.QC-Cluster-MapQuery.R
 
 2.DEG_Enrichment_Vis.R
 
